@@ -1,0 +1,33 @@
+# Parámetros comunes a todos los perfiles. Los perfiles heredan de acá con `hereda = "base"`.
+# Los números con decimales van entre comillas: se leen como Decimal, nunca como float.
+
+[elegibilidad]
+edad_minima = 18
+edad_maxima = 75
+antiguedad_minima_meses = 6
+mora_maxima_dias = 90
+
+[buro]
+score_minimo = 300
+score_maximo = 900
+consultas_libres = 2
+penalizacion_por_consulta = "25"
+
+# Días de mora -> puntos que se restan (se aplica el tramo más alto alcanzado).
+[buro.penalizacion_mora]
+"0" = "0"
+"15" = "40"
+"30" = "90"
+"60" = "180"
+
+[capacidad]
+factor_ingreso_variable = "0.5"
+dti_base = "0.15"
+pendiente_dti = "2000"
+dti_alerta = "0.45"
+
+[comportamiento]
+peso_utilizacion = "600"
+penalizacion_mora_15 = "100"
+penalizacion_mora_30 = "200"
+utilizacion_alerta = "0.85"

@@ -1,0 +1,18 @@
+{
+  "solicitud_id": "SOL-00001",
+  "cliente": {
+    "edad": 41,
+    "tipo_empleo": "dependiente",
+    "antiguedad_laboral_meses": 64
+  },
+  "ingresos": {
+    "fijo_mensual": "1850.00",
+    "variable_6m": ["120.00", "0.00", "95.00", "210.00", "0.00", "130.00"]
+  },
+  "deudas": [
+    { "tipo": "tarjeta", "saldo": "640.00", "cupo": "2500.00", "cuota": "45.00", "dias_mora": 0 },
+    { "tipo": "automotriz", "saldo": "7300.00", "cuota": "260.00", "dias_mora": 0 }
+  ],
+  "buro": { "score": 744, "consultas_6m": 1, "peor_mora_12m": 0 },
+  "solicitud": { "producto": "consumo", "monto": "5000.00", "plazo_meses": 24, "tasa_anual": "0.1650" }
+}

@@ -1,0 +1,13 @@
+# Perfil de desarrollo: pesos parejos para probar cada fase por separado.
+# NO es el perfil de producción.
+hereda = "base"
+
+[pesos.consumo]
+buro = "0.34"
+capacidad = "0.33"
+comportamiento = "0.33"
+
+[pesos.automotriz]
+buro = "0.34"
+capacidad = "0.33"
+comportamiento = "0.33"

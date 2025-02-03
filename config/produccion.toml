@@ -1,0 +1,12 @@
+# Perfil de producción. Los pesos los aprueba el comité de Riesgo: no cambiarlos sin acta.
+hereda = "base"
+
+[pesos.consumo]
+buro = "0.40"
+capacidad = "0.35"
+comportamiento = "0.25"
+
+[pesos.automotriz]
+buro = "0.45"
+capacidad = "0.35"
+comportamiento = "0.20"
